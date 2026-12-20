@@ -99,3 +99,7 @@ cargo run -p fag-cli -- watch-rules --interval 5 --monitor-only
 
 - 构建并复制后端到 Godot 项目：`powershell -ExecutionPolicy Bypass -File scripts\\build-gui.ps1`
 - Godot 打开：`apps\\gui\\project.godot`，运行即可（当前 GUI 通过调用 `apps\\gui\\bin\\fag.exe` 工作）。
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
